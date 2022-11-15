@@ -1,0 +1,1 @@
+Welcome to the Ligma-OS wiki! Ligma-OS is a Operating System made by a python developer who's name is Namish Reddy Marri. This made fully in python and with no experience. This OS was made using 1 tutorial which helped the developer finish some other features. He is Still working on it and will be for 3-4 months. Wiki Publish date:15/11/2022
